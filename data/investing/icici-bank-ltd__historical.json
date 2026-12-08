@@ -1027,16 +1027,20 @@
     {
       "date": "2026-12-07",
       "close": 1652.199951171875
+    },
+    {
+      "date": "2026-12-08",
+      "close": 1666.5
     }
   ],
   "range_52w_low": 1205.9000244140625,
   "range_52w_high": 1685.0999755859375,
-  "perf_1d": 1.22,
-  "perf_1w": 4.368,
-  "perf_1m": 5.8427,
-  "perf_3m": 16.8494,
-  "perf_6m": 31.7645,
-  "perf_ytd": 23.8365,
+  "perf_1d": 0.87,
+  "perf_1w": 1.2454,
+  "perf_1m": 6.4856,
+  "perf_3m": 19.0868,
+  "perf_6m": 33.2987,
+  "perf_ytd": 24.0971,
   "perf_source": "investing_published",
-  "perf_updated_at": "2026-12-06T12:15:34.578Z"
+  "perf_updated_at": "2026-12-08T12:15:49.611Z"
 }
